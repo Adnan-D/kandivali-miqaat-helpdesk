@@ -12,6 +12,7 @@
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://adnan-d.github.io/kandivali-miqaat-helpdesk/">
 <meta name="theme-color" content="#0b5a3c">
+<meta name="author" content="Adnan Dahodwala, Hatim Anandwala">
 <!-- Hero photo: Husain Nadir, https://commons.wikimedia.org/wiki/File:The_mausoleum_Syedna_Ismail_Badruddin_(II)_Bin_Syedi_Sheikh_Adam_(died_on_7_Moharram_1150_H_(1738_AD)_in_Jamnagar,_India)_was_the_38th_D%C4%81%27%C4%AB_of_the_Dawoodi_Bohras.jpg, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ -->
 <link rel="icon" href="img/toloba-green.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -141,7 +142,7 @@ main>section{padding:80px 0;border-top:1px solid var(--line)}
 .empty{display:none;padding:22px;border:2px dashed var(--line);border-radius:var(--r);color:var(--muted)}
 
 /* help */
-.grid-help{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.grid-help{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .who{font-weight:600;color:var(--ink)}
 .pending{display:inline-block;font-size:.9rem;font-weight:600;color:var(--maroon);background:#f6e9e6;border-radius:8px;padding:8px 10px}
 .helpline{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;background:var(--maroon);color:#fff;border-radius:var(--r);padding:22px 26px;margin-bottom:16px}
@@ -155,12 +156,14 @@ footer{background:#10201a;color:#d8e2db;padding:48px 0 120px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center}
 footer img{width:96px;height:96px;border-radius:14px}
 footer p{max-width:44em;color:#a9b8af;font-size:.95rem}
+footer .made{flex-basis:100%;border-top:1px solid #2a3d34;padding-top:18px;margin-top:4px;color:#d8e2db;font-size:.95rem;max-width:none}
+footer .made b{color:#fff;font-weight:600}
 footer strong{color:#fff;display:block;font-size:1.05rem;margin-bottom:4px}
 
 /* phone bar */
 .bar{display:none}
 @media (max-width:1024px){
- .grid4,.grid-help{grid-template-columns:1fr 1fr}
+ .grid4{grid-template-columns:1fr 1fr}
  .route,.bwrap{grid-template-columns:1fr}
  .bwrap .mapfig{position:static}
 }
@@ -205,7 +208,6 @@ footer strong{color:#fff;display:block;font-size:1.05rem;margin-bottom:4px}
  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
  <symbol id="i-wheel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="1.6"/><path d="M11 7v6h5l3 5M8.5 10A5.5 5.5 0 1 0 15 18"/></symbol>
  <symbol id="i-bus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M7 21v-4M17 21v-4"/><circle cx="8" cy="14" r=".6"/><circle cx="16" cy="14" r=".6"/></symbol>
- <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2"/><path d="M6 16a3 3 0 0 1 6 0M15 10h3M15 14h3"/></symbol>
  <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
  <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></symbol>
@@ -329,7 +331,6 @@ footer strong{color:#fff;display:block;font-size:1.05rem;margin-bottom:4px}
   <div class="grid-help">
    <article class="card"><div class="ic"><svg><use href="#i-wheel"/></svg></div><h3>Wheelchair</h3><p><span class="who">Hussain Bhai Changi</span><br>Saifee Ambulance Head<br>+91 87677 77007</p><a class="btn btn-p" href="tel:+918767777007"><svg><use href="#i-phone"/></svg>Call for a wheelchair</a></article>
    <article class="card"><div class="ic"><svg><use href="#i-bus"/></svg></div><h3>Transport</h3><p>Transport is provided. <span class="who">Abbas Bhai Javadwala</span>, Transport Head, arranges it.</p><!-- TODO: the knowledge base gives "88776852" (8 digits); add his full number here --><a class="btn btn-s" href="tel:+919082612800"><svg><use href="#i-phone"/></svg>Ask the helpline</a></article>
-   <article class="card"><div class="ic"><svg><use href="#i-card"/></svg></div><h3>Waaz pass "Pending" on ITS</h3><p>If your Waaz pass still shows as pending, see the IT team at the venue with your ITS card. They will check it there.</p></article>
    <article class="card"><div class="ic"><svg><use href="#i-hand"/></svg></div><h3>Khidmat</h3><p>To do khidmat or contribute towards the Miqaat, contact the Toloba office.</p></article>
   </div>
   <div class="share">
@@ -344,6 +345,7 @@ footer strong{color:#fff;display:block;font-size:1.05rem;margin-bottom:4px}
  <div class="wrap">
   <img src="img/helpdesk-logo.webp" alt="" width="96" height="96" loading="lazy">
   <div><strong>Toloba ul Kulliyaat il Mumenoon, Kandivali</strong><p>Khidmat for the Miqaat of Syedna Ismail Badruddin RA, 1448H. For any query, call the Toloba helpline on <a href="tel:+919082612800" style="color:#fff">+91 90826 12800</a>.</p></div>
+  <p class="made">Created and maintained by <b>Adnan Dahodwala</b> &amp; <b>Hatim Anandwala</b> for Toloba Kandivali</p>
  </div>
 </footer>
 
