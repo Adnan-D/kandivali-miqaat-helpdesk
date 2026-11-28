@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Miqaat Helpdesk · Kandivali</title>
+<meta name="description" content="Toloba helpdesk for mumineen visiting Kandivali for the Miqaat of Syedna Ismail Badruddin RA and the Tashreef aawri of Syedna Aali Qadr Mufaddal Saifuddin TUS, 30 November to 2 December 2026.">
+<meta property="og:title" content="Miqaat Helpdesk · Kandivali">
+<meta property="og:description" content="Saifee Masjid, Mawaid, parking, Mahal us Shifa and every building, one tap from Google Maps.">
+<meta property="og:image" content="img/qubba.webp">
+<meta name="theme-color" content="#0b5a3c">
+<!-- Hero photo: Husain Nadir, https://commons.wikimedia.org/wiki/File:The_mausoleum_Syedna_Ismail_Badruddin_(II)_Bin_Syedi_Sheikh_Adam_(died_on_7_Moharram_1150_H_(1738_AD)_in_Jamnagar,_India)_was_the_38th_D%C4%81%27%C4%AB_of_the_Dawoodi_Bohras.jpg, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ -->
+<link rel="icon" href="img/toloba-green.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e6;--card:#fffdf8;--ink:#14261e;--muted:#4f5d55;--green:#0b5a3c;--green-2:#08472f;--teal:#1d6b72;--maroon:#74202f;--line:#ddd2bb;
+--z-pink:#a8327f;--z-blue:#2a7fae;--z-orange:#c8622a;--z-green:#3f8a3a;--r:14px;--wrap:1180px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,5.2vw,4rem)}
+h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
+h3{font-size:1.3rem}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--green);color:#fff;padding:10px 16px;border-radius:8px;z-index:50}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--maroon);outline-offset:3px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(246,241,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
+.brand img{width:40px;height:40px;border-radius:9px}
+.top nav{margin-left:auto;display:flex;gap:4px}
+.top nav a{text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:500;color:var(--muted)}
+.top nav a:hover{background:#ebe3d2;color:var(--ink)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:12px;font:600 16px Figtree,sans-serif;text-decoration:none;border:2px solid var(--green);cursor:pointer;transition:transform .15s,background .15s,color .15s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-p{background:var(--green);color:#fff}
+.btn-p:hover{background:var(--green-2);transform:translateY(-2px)}
+.btn-s{background:transparent;color:var(--green)}
+.btn-s:hover{background:var(--green);color:#fff;transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+
+/* hero */
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.when{display:flex;flex-direction:column;gap:2px;font-weight:600;color:var(--maroon);margin-bottom:14px}
+.when span+span{font-weight:500;color:var(--muted)}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.2rem);color:var(--green)}
+.masarrat{width:min(100%,520px);margin-top:14px}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:34em;margin:20px 0 30px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero-pic{position:relative;justify-self:end;width:min(100%,400px)}
+.arch{border-radius:180px 180px var(--r) var(--r);overflow:hidden;border:6px solid var(--card);box-shadow:0 0 0 1px var(--line),0 24px 50px -28px rgba(20,38,30,.5);aspect-ratio:4/5.4}
+.arch img{object-position:50% 12%}
+.arch img{width:100%;height:100%;object-fit:cover}
+.hero-pic .seal{position:absolute;left:-46px;bottom:-26px;width:140px;height:140px;object-fit:contain;border-radius:20px;background:#fff;padding:6px;box-shadow:0 0 0 1px var(--line),0 12px 30px -16px rgba(20,38,30,.5)}
+[data-enter]{animation:enter .7s cubic-bezier(.2,.7,.2,1) both}
+[data-enter="2"]{animation-delay:.12s}
+@keyframes enter{from{opacity:0;transform:translateY(14px)}}
+
+/* sections */
+main>section{padding:80px 0;border-top:1px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px}
+.head p{color:var(--muted);max-width:30em}
+
+/* place cards */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 16px 32px -24px rgba(20,38,30,.55)}
+.card{display:grid;grid-template-columns:auto 1fr;align-content:start;column-gap:12px}
+.card>*{grid-column:1/-1}
+.card>.ic{grid-column:1;color:var(--green);display:flex;align-items:center}
+.card>.ic+h3{grid-column:2;align-self:center}
+.ic svg{width:28px;height:28px}
+.card>.btn{align-self:end}
+.card p{color:var(--muted);flex:1}
+.card .note{font-size:.92rem;color:var(--maroon);background:#f6e9e6;border-radius:10px;padding:10px 12px;flex:none}
+.card .btn{margin-top:6px;width:100%}
+
+/* type moment */
+.always{background:var(--green);color:#f6f1e6;border:0!important}
+.always .wrap{display:grid;grid-template-columns:220px 1fr;gap:56px;align-items:center;max-width:900px}
+.always h2{font-size:clamp(2.4rem,5vw,3.6rem)}
+.always .addr{color:#cfe3d7;font-size:1.1rem;margin-top:6px}
+.always .hours{font:500 clamp(1.5rem,2.6vw,2rem)/1.3 Fraunces,serif;margin:22px 0 6px;color:#f6f1e6}
+.always .hours b{color:#e9c873;font-weight:600}
+.open-pic{border-radius:90px 90px 12px 12px;overflow:hidden;border:4px solid #d3ab51;aspect-ratio:3/4}
+.open-pic img{width:100%;height:100%;object-fit:cover}
+.always p{font-size:1.25rem;max-width:26em}
+.always .btn{border-color:#f6f1e6;color:#f6f1e6;margin-top:22px}
+.always .btn:hover{background:#f6f1e6;color:var(--green)}
+
+/* routes */
+.route{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:#ebe3d2;padding:6px;border-radius:14px;margin-bottom:22px}
+.seg button{min-height:52px;border:0;border-radius:10px;background:transparent;font:600 15px Figtree,sans-serif;color:var(--muted);cursor:pointer;padding:6px 8px;line-height:1.2;transition:background .15s}
+.seg button:hover{background:#e2d8c4}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--green);box-shadow:0 2px 8px -4px rgba(20,38,30,.4)}
+.steps{list-style:none;padding:0;counter-reset:s;display:grid;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:600}
+.steps b{display:block}
+.steps span{color:var(--muted)}
+.panel .acts{margin-top:18px}
+.mapfig{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px;overflow:hidden}
+.mapfig img{border-radius:8px;transition:transform .3s}
+.mapfig a:hover img{transform:scale(1.02)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;padding:12px 6px 4px;font-size:.95rem;color:var(--muted)}
+.legend i{display:inline-block;width:22px;height:6px;border-radius:3px;margin-right:8px;vertical-align:middle}
+
+/* buildings */
+.bwrap{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
+.bwrap .mapfig{position:sticky;top:84px}
+.search{display:block;position:relative;margin-bottom:16px}
+.search input{width:100%;min-height:56px;border:2px solid var(--line);border-radius:12px;background:var(--card);font:500 17px Figtree,sans-serif;padding:0 16px 0 48px;color:var(--ink)}
+.search input:focus{border-color:var(--green);outline:0}
+.search svg{position:absolute;left:16px;top:18px;width:20px;height:20px;color:var(--muted)}
+.blist{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.b{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.b:hover{transform:translateY(-2px);box-shadow:0 16px 32px -24px rgba(20,38,30,.55)}
+.b .ph{aspect-ratio:4/3;overflow:hidden;background:var(--z);position:relative}
+.b .ph img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.b:hover .ph img{transform:scale(1.03)}
+.b .ph .none{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:600 1.1rem Figtree,sans-serif;text-align:center;padding:12px}
+.b .num{position:absolute;left:10px;top:10px;min-width:34px;height:34px;border-radius:9px;background:var(--z);color:#fff;font-weight:700;display:grid;place-items:center;padding:0 8px;box-shadow:0 0 0 2px #fff}
+.b .tx{padding:14px 14px 16px;display:flex;flex-direction:column;gap:2px;flex:1}
+.b .tx small{color:var(--muted);font-weight:500}
+.b .btn{margin-top:12px;min-height:46px;font-size:15px}
+.empty{display:none;padding:22px;border:2px dashed var(--line);border-radius:var(--r);color:var(--muted)}
+
+/* help */
+.grid-help{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.who{font-weight:600;color:var(--ink)}
+.pending{display:inline-block;font-size:.9rem;font-weight:600;color:var(--maroon);background:#f6e9e6;border-radius:8px;padding:8px 10px}
+.helpline{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;background:var(--maroon);color:#fff;border-radius:var(--r);padding:22px 26px;margin-bottom:16px}
+.helpline span{display:block;color:#f2d6da;font-weight:500}
+.helpline .num{font:600 clamp(1.8rem,3.4vw,2.6rem)/1.15 Fraunces,serif;text-decoration:none;color:#fff;display:inline-block;min-height:44px}
+.btn-l{background:#fff;color:var(--maroon);border-color:#fff}.btn-l:hover{background:#f6e9e6;transform:translateY(-2px)}
+.share{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.share p{flex:1;min-width:220px;font-weight:500}
+
+footer{background:#10201a;color:#d8e2db;padding:48px 0 120px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center}
+footer img{width:96px;height:96px;border-radius:14px}
+footer p{max-width:44em;color:#a9b8af;font-size:.95rem}
+footer strong{color:#fff;display:block;font-size:1.05rem;margin-bottom:4px}
+
+/* phone bar */
+.bar{display:none}
+@media (max-width:1024px){
+ .grid4,.grid-help{grid-template-columns:1fr 1fr}
+ .route,.bwrap{grid-template-columns:1fr}
+ .bwrap .mapfig{position:static}
+}
+@media (max-width:760px){
+ body{font-size:16px}
+ .top nav{display:none}
+ .hero{padding:28px 0 48px}
+ .hero .wrap{grid-template-columns:1fr;gap:36px}
+ .hero .wrap{gap:24px}
+ .hero-pic{justify-self:stretch;width:100%;order:-1}
+ .arch{aspect-ratio:16/9;border-radius:200px 200px var(--r) var(--r)}
+ .arch img{object-position:50% 14%}
+ .hero-pic .seal{left:auto;right:10px;bottom:-22px;width:92px;height:92px;padding:4px;border-radius:14px}
+ .acts .btn{width:100%}
+ main>section{padding:56px 0}
+ .head{display:block}.head p{margin-top:10px}
+ .grid4,.grid-help,.blist{grid-template-columns:1fr}
+ .always .wrap{grid-template-columns:110px 1fr;gap:20px;align-items:start}
+ .always .btn{width:100%}
+ .helpline .btn{width:100%}
+ .seg button{font-size:14px}
+ .b{flex-direction:row}
+ .b .ph{aspect-ratio:auto;width:120px;flex:none}
+ .b .btn{width:100%}
+ .bar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--card);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:6px;box-shadow:0 -10px 30px -20px rgba(20,38,30,.5)}
+ .bar a{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;font-weight:600;font-size:13px;color:var(--green);border-radius:10px}
+ .bar a:active{background:#e6efe9}
+ .bar svg{width:22px;height:22px}
+ .bar a.hl{background:var(--green);color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="i-dome" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3M6 13a6 6 0 0 1 12 0M4 13h16v8H4zM10 21v-4a2 2 0 0 1 4 0v4"/></symbol>
+ <symbol id="i-food" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h18a9 9 0 0 1-18 0zM12 4v3M8 5.5l1 2M16 5.5l-1 2"/></symbol>
+ <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h14l2 5v5h-2M5 12h14"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-wheel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="1.6"/><path d="M11 7v6h5l3 5M8.5 10A5.5 5.5 0 1 0 15 18"/></symbol>
+ <symbol id="i-bus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M7 21v-4M17 21v-4"/><circle cx="8" cy="14" r=".6"/><circle cx="16" cy="14" r=".6"/></symbol>
+ <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2"/><path d="M6 16a3 3 0 0 1 6 0M15 10h3M15 14h3"/></symbol>
+ <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+ <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></symbol>
+</svg>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#top"><img src="img/toloba-green.webp" alt="" width="40" height="40">Kandivali Miqaat Helpdesk</a>
+  <nav aria-label="Sections">
+   <a href="#places">Places</a><a href="#getting-here">Getting here</a><a href="#buildings">Buildings</a><a href="#help">Help</a>
+  </nav>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="border:0">
+ <div class="wrap">
+  <div data-enter>
+   <p class="when"><span>Miqaat of Syedna Ismail Badruddin RA</span><span>30 November – 2 December 2026 · Kandivali</span></p>
+   <h1>Ahlan wa Sahlan</h1>
+   <img class="masarrat" src="img/masarrat.webp" alt="Masarrat qudoom Syedna Aali Qadr Saifuddin ila ahl Kandivali, sanah 1448: the joy of Syedna Aali Qadr Saifuddin TUS arriving among the mumineen of Kandivali, 1448H" width="1260" height="248">
+   <p class="lead">Syedna Ismail Badruddin RA na Miqaat ane Aqa Moula, Syedna Aali Qadr Mufaddal Saifuddin TUS ni Tashreef aawri na mubarak mauqe par, Kandivali Jamaat tamam mumineen, mumenaat ane farzando nu istiqbal kare chhe.</p>
+   <div class="acts">
+    <a class="btn btn-p" href="https://maps.app.goo.gl/nX4YvKFLB2givPD79" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Directions to Saifee Masjid</a>
+    <a class="btn btn-s" href="tel:+919082612800"><svg><use href="#i-phone"/></svg>Call Toloba helpline</a>
+   </div>
+  </div>
+  <div class="hero-pic" data-enter="2">
+   <div class="arch"><img src="img/qubba.webp" alt="The white marble qubba of the Mazaar-e-Badri in Jamnagar" title="Mazaar-e-Badri, Jamnagar. Photo: Husain Nadir, Wikimedia Commons, CC BY-SA 4.0" width="1080" height="2400"></div>
+   <img class="seal" src="img/helpdesk-logo.webp" alt="Toloba ul Kulliyaat il Mumenoon, Kandivali Helpdesk" width="132" height="132">
+  </div>
+ </div>
+</section>
+
+<section id="places">
+ <div class="wrap">
+  <div class="head"><h2>Where do you need to go?</h2><p>Each button opens Google Maps with the route from where you stand.</p></div>
+  <div class="grid4">
+   <article class="card"><div class="ic"><svg><use href="#i-dome"/></svg></div><h3>Saifee Masjid</h3><p>Waaz mubarak and majlis, in Bohra Colony, Kandivali West.</p><a class="btn btn-p" href="https://maps.app.goo.gl/nX4YvKFLB2givPD79" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Open in Maps</a></article>
+   <article class="card"><div class="ic"><svg><use href="#i-food"/></svg></div><h3>Mawaid</h3><p>Jaman for mumineen during the Miqaat, near Domino's Pizza, Kandivali West.</p><a class="btn btn-p" href="https://maps.app.goo.gl/1EapZM6RyBkjnga4A" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Open in Maps</a></article>
+   <article class="card"><div class="ic"><svg><use href="#i-car"/></svg></div><h3>Parking</h3><p>Cars and scooters park at Vijay Park CHS.</p><p class="note">Parked anywhere else, your vehicle is at your own risk: the parking team and the masjid are not responsible.</p><a class="btn btn-p" href="https://maps.app.goo.gl/HCj1dZNrotJSkZ179" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Open in Maps</a></article>
+   <article class="card"><div class="ic"><svg><use href="#i-plus"/></svg></div><h3>Mahal us Shifa</h3><p>First aid and medical help, behind the Kibla on the ground floor of the masjid.</p><a class="btn btn-p" href="https://maps.google.com/maps?q=19.2046521%2C72.8406617&amp;z=17&amp;hl=en" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Open in Maps</a></article>
+  </div>
+ </div>
+</section>
+
+<section class="always" aria-labelledby="open-h">
+ <div class="wrap">
+  <div class="open-pic"><img src="img/masjid.webp" alt="The gate and minaret of Saifee Masjid, Kandivali" width="335" height="597" loading="lazy"></div>
+  <div>
+   <h2 id="open-h">Saifee Masjid</h2>
+   <p class="addr">Bohra Colony, Kandivali West</p>
+   <a class="btn btn-s" href="https://maps.app.goo.gl/nX4YvKFLB2givPD79" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Directions to the masjid</a>
+  </div>
+ </div>
+</section>
+
+<section id="getting-here">
+ <div class="wrap">
+  <div class="head"><h2>Getting to the masjid</h2><p>Choose how you are travelling and follow the steps.</p></div>
+  <div class="route">
+   <div>
+    <div class="seg" role="group" aria-label="How are you travelling?">
+     <button type="button" aria-pressed="true" data-r="train">From Kandivali station</button>
+     <button type="button" aria-pressed="false" data-r="metro">From Dhanukarwadi metro</button>
+     <button type="button" aria-pressed="false" data-r="car">By car or scooter</button>
+    </div>
+    <div class="panel" data-p="train">
+     <ol class="steps">
+      <li><div><b>Take a rickshaw from Kandivali station</b><span>The masjid is about 1.5 km away and the fare is about ₹26.</span></div></li>
+      <li><div><b>Ask to be dropped at Bohra Colony</b><span>Going by bus instead? Ask the conductor for the "Village" stop.</span></div></li>
+      <li><div><b>Walk to Saifee Masjid</b><span>Toloba khidmatguzaar at Saifee Masjid will guide you from there.</span></div></li>
+     </ol>
+     <div class="acts"><a class="btn btn-p" href="https://maps.app.goo.gl/bBgg3k4V2e8NGYtT7" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Route from the station</a></div>
+    </div>
+    <div class="panel" data-p="metro" hidden>
+     <ol class="steps">
+      <li><div><b>Get off at Dhanukarwadi Metro Station</b><span>It is the nearest metro station to the masjid.</span></div></li>
+      <li><div><b>Take a rickshaw to Bohra Colony</b><span>Ask the driver for Saifee Masjid.</span></div></li>
+     </ol>
+     <div class="acts"><a class="btn btn-p" href="https://maps.app.goo.gl/QKsET9sxEKiKqMSv5" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Metro station in Maps</a><a class="btn btn-s" href="https://maps.app.goo.gl/nX4YvKFLB2givPD79" target="_blank" rel="noopener">Masjid in Maps</a></div>
+    </div>
+    <div class="panel" data-p="car" hidden>
+     <ol class="steps">
+      <li><div><b>Drive to Vijay Park CHS</b><span>This is the parking for cars and scooters.</span></div></li>
+      <li><div><b>Park only in the marked area</b><span>Anywhere else is at your own risk.</span></div></li>
+      <li><div><b>Walk over to the masjid</b><span>Need a wheelchair from the parking? Call the Saifee Ambulance team.</span></div></li>
+     </ol>
+     <div class="acts"><a class="btn btn-p" href="https://maps.app.goo.gl/HCj1dZNrotJSkZ179" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Parking in Maps</a><a class="btn btn-s" href="#help">Wheelchair help</a></div>
+    </div>
+   </div>
+   <div class="mapfig">
+    <a href="img/route-map.webp" target="_blank" rel="noopener" aria-label="Open the route map full size"><img src="img/route-map.webp" alt="Map of routes to Saifee Masjid: from Dhanukarwadi metro in blue and from Kandivali railway station in green" width="1600" height="900" loading="lazy"></a>
+    <div class="legend"><span><i style="background:#3446c8"></i>From Dhanukarwadi metro</span><span><i style="background:#3ec43e"></i>From Kandivali station</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="buildings">
+ <div class="wrap">
+  <div class="head"><h2>Find a building in the mohallah</h2><p>Type the name, or match its number on the zone map.</p></div>
+  <div class="bwrap">
+   <div class="mapfig">
+    <a href="img/zone-map.webp" target="_blank" rel="noopener" aria-label="Open the zone map full size"><img src="img/zone-map.webp" alt="Zone map of the buildings around Saifee Masjid, numbered 1 to 10" width="1600" height="900" loading="lazy"></a>
+    <div class="legend"><span><i style="background:var(--z-blue)"></i>Badri, Fakhri, Murtaza</span><span><i style="background:var(--z-orange)"></i>Mohammadi, Husaini, Raj Tower</span><span><i style="background:var(--z-green)"></i>Burhani, Bhavya, Sugra</span></div>
+   </div>
+   <div>
+    <label class="search"><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search buildings</span><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="Type a building name, e.g. Badri" autocomplete="off"></label>
+    <ul class="blist" id="blist"></ul>
+    <p class="empty" id="empty">No building matches that name. Try another spelling, or call the Toloba helpline on +91 90826 12800.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="help">
+ <div class="wrap">
+  <div class="head"><h2>Need help?</h2><p>For any query, call the Toloba helpline. For a wheelchair, call the Saifee Ambulance team directly.</p></div>
+  <div class="helpline"><div><span>Toloba helpline, for all queries</span><a class="num" href="tel:+919082612800">+91 90826 12800</a></div><a class="btn btn-l" href="tel:+919082612800"><svg><use href="#i-phone"/></svg>Call the helpline</a></div>
+  <div class="grid-help">
+   <article class="card"><div class="ic"><svg><use href="#i-wheel"/></svg></div><h3>Wheelchair</h3><p><span class="who">Hussain Bhai Changi</span><br>Saifee Ambulance Head<br>+91 87677 77007</p><a class="btn btn-p" href="tel:+918767777007"><svg><use href="#i-phone"/></svg>Call for a wheelchair</a></article>
+   <article class="card"><div class="ic"><svg><use href="#i-bus"/></svg></div><h3>Transport</h3><p>Transport is provided. <span class="who">Abbas Bhai Javadwala</span>, Transport Head, arranges it.</p><!-- TODO: the knowledge base gives "88776852" (8 digits); add his full number here --><a class="btn btn-s" href="tel:+919082612800"><svg><use href="#i-phone"/></svg>Ask the helpline</a></article>
+   <article class="card"><div class="ic"><svg><use href="#i-card"/></svg></div><h3>Waaz pass "Pending" on ITS</h3><p>If your Waaz pass still shows as pending, see the IT team at the venue with your ITS card. They will check it there.</p></article>
+   <article class="card"><div class="ic"><svg><use href="#i-hand"/></svg></div><h3>Khidmat</h3><p>To do khidmat or contribute towards the Miqaat, contact the Toloba office.</p></article>
+  </div>
+  <div class="share">
+   <p>Send this page to your family and to mumineen travelling with you for the Miqaat.</p>
+   <a class="btn btn-p" id="wa" href="https://wa.me/?text=Kandivali%20Helpdesk" target="_blank" rel="noopener"><svg><use href="#i-share"/></svg>Share on WhatsApp</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img src="img/helpdesk-logo.webp" alt="" width="96" height="96" loading="lazy">
+  <div><strong>Toloba ul Kulliyaat il Mumenoon, Kandivali</strong><p>Khidmat for the Miqaat of Syedna Ismail Badruddin RA, 1448H. For any query, call the Toloba helpline on <a href="tel:+919082612800" style="color:#fff">+91 90826 12800</a>.</p></div>
+ </div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions">
+ <a href="https://maps.app.goo.gl/nX4YvKFLB2givPD79" target="_blank" rel="noopener" class="hl"><svg><use href="#i-dome"/></svg>Masjid</a>
+ <a href="https://maps.app.goo.gl/HCj1dZNrotJSkZ179" target="_blank" rel="noopener"><svg><use href="#i-car"/></svg>Parking</a>
+ <a href="tel:+919082612800"><svg><use href="#i-phone"/></svg>Helpline</a>
+</nav>
+
+<script>
+// buildings: [map no, name, zone colour, photo, maps link, other spellings]
+const B=[
+ [2,'Badri Building','blue','badri','https://maps.app.goo.gl/gFFYDVP6qWLbMvAx9',''],
+ [3,'Fakhri Apartments','blue','fakhri','https://maps.app.goo.gl/Nx4Ddk5NCraLWZM39','fakhri building'],
+ [4,'Murtaza Building','blue','murtaza','https://maps.app.goo.gl/WFiqEkBbmZMvQ8aV8','murtuza'],
+ [5,'Mohammadi Building','orange','mohammadi','https://maps.app.goo.gl/n7Bm8AVruHZL6w2VA','mohammedi mohmeedi mohamadi'],
+ [6,'Husaini Building','orange','husaini','https://maps.app.goo.gl/4N4E5G3ajdApfeWb9','hooseini huseini hussaini'],
+ [7,'Raj Tower','orange','','https://maps.app.goo.gl/ARZNqX8mziJ7wr2z8',''],
+ [8,'Burhani Heritage','green','burhani','https://maps.app.goo.gl/JmoXGXWU85HvT5S99','burhani building'],
+ [9,'Bhavya Heights','green','','https://maps.app.goo.gl/9nuihfVUYwH8FdN87','bhavya building'],
+ [10,'Sugra Heritage','green','sugra','https://maps.app.goo.gl/jErgYguyAYrV1S7f9','sugra building sugra heights'],
+ ['–','Abhishak Building','','abhishak','https://maps.app.goo.gl/JcnMUBftqi4aykSPA','abhishek tower']
+];
+const Z={blue:'var(--z-blue)',orange:'var(--z-orange)',green:'var(--z-green)','':'var(--teal)'};
+const L=document.getElementById('blist');
+L.innerHTML=B.map(([n,name,z,ph,url,alt])=>`<li class="b" style="--z:${Z[z]}" data-k="${(name+' '+alt).toLowerCase()}">
+ <div class="ph">${ph?`<img src="img/${ph}.webp" alt="${name}" loading="lazy">`:`<span class="none">${name}</span>`}<span class="num" aria-label="Map number ${n}">${n}</span></div>
+ <div class="tx"><h3>${name}</h3><small>${z?z[0].toUpperCase()+z.slice(1)+' zone':'Mathuradas Road, outside the zone map'}</small>
+ <a class="btn btn-s" href="${url}" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Open in Maps</a></div></li>`).join('');
+const q=document.getElementById('q'),E=document.getElementById('empty');
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;
+ for(const li of L.children){const on=!v||li.dataset.k.includes(v);li.hidden=!on;n+=on}
+ E.style.display=n?'none':'block'});
+// travel switcher
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ document.querySelectorAll('[data-p]').forEach(p=>p.hidden=p.dataset.p!==b.dataset.r)}));
+// share the real address of this page
+const wa=document.getElementById('wa');
+if(location.protocol.startsWith('http'))wa.href='https://wa.me/?text='+encodeURIComponent('Miqaat Helpdesk, Kandivali: Saifee Masjid, Mawaid, parking and every building on Google Maps: '+location.href);
+wa.addEventListener('click',e=>{if(navigator.share&&matchMedia('(max-width:760px)').matches){e.preventDefault();navigator.share({title:document.title,url:location.href}).catch(()=>{})}});
+</script>
+</body>
+</html>
